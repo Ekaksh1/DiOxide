@@ -1,0 +1,26 @@
+{
+  "num_training_pairs": 500,
+  "transition_model_r2": 0.6311640279676805,
+  "feature_names": [
+    "bpm1",
+    "energy1",
+    "bass1",
+    "mid1",
+    "treble1",
+    "mfcc_mean1",
+    "mfcc_std1",
+    "spectral_centroid1",
+    "zero_crossing_rate1",
+    "onset_count1",
+    "bpm2",
+    "energy2",
+    "bass2",
+    "mid2",
+    "treble2",
+    "mfcc_mean2",
+    "mfcc_std2",
+    "spectral_centroid2",
+    "zero_crossing_rate2",
+    "onset_count2"
+  ]
+}
